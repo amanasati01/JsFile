@@ -6,3 +6,6 @@ while(endTime - startTime < 10000){
 setTimeout(()=>{
     console.log("5 seconds have passed");
 })
+for(let i = 0; i < 1000000000; i++){
+    
+}
